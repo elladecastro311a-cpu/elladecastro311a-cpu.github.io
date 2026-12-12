@@ -158,7 +158,21 @@
     /* Tap hint only exists on mobile */
     .dcTapHint{ display:none; }
   </style>
-</head>
+<style>
+body{overflow-x:clip;height:auto}
+.topbar{position:static}
+.topbar .container{padding-block:8px}
+.workBlock .videoCard{min-width:0}
+.workIndex{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;position:sticky;top:0;background:#0a0a0b;padding:10px 0;z-index:20}
+.workIndex a{display:grid;place-items:center;text-align:center;color:#eee;border:1px solid var(--hair);border-radius:9px;font:600 14px/1.2 system-ui;padding:12px 3px;text-decoration:none}
+.workIndex a[aria-current]{background:var(--ink);color:var(--paper)}
+.workIndex a:hover,.workIndex a:focus-visible{border-color:var(--pop)}
+.workBlock,.dcGroup,.videoCard{scroll-margin-top:var(--offset,110px)}
+.workBlock{margin:28px 0 54px}
+.workHeading{font:600 clamp(24px,3vw,36px)/1.15 Georgia,serif;margin:0 0 20px;letter-spacing:-.02em}
+.workHeading small{font:600 12px system-ui;color:#bbb;letter-spacing:.08em;margin-left:12px;white-space:nowrap}
+@media(max-width:850px){.workIndex{grid-template-columns:repeat(3,1fr)}.workIndex a{font-size:12px;padding:5px 2px;min-height:40px}.workBlock{margin:16px 0 36px}}
+</style></head>
 
 <body>
   <div class="topbar">
@@ -168,7 +182,7 @@
         <nav class="nav">
           <a href="index.html">Home</a>
           <a href="photography.html">Photography</a>
-          <a href="video.html">Video</a>
+          <a href="video.html">Work</a>
           <a href="about.html">About</a>
         </nav>
       </div>
@@ -178,33 +192,259 @@
   <div class="container">
     <section class="storeHero">
       <p class="kicker">Video</p>
-      <h1 class="h1">Broadcast, interviews, and story-driven work.</h1>
-      <p class="sub">Camera work for live sports and studio-style interviews, plus documentary and informational projects.</p>
+      <h1 class="h1">Live sports &amp; video production.</h1>
+      <p class="sub">I operate cameras for live games and studio interviews, edit pregame features, and produce short films.</p>
     </section>
 
-    <!-- ===== MAIN TABS ===== -->
-    <div class="tabs" role="tablist" aria-label="Video categories">
-      <button class="tabBtn active" role="tab" aria-selected="true" data-tab="dc">
-        <span class="tabIcon">🏛️</span> Daily Caller
-      </button>
-      <button class="tabBtn" role="tab" aria-selected="false" data-tab="sports">
-        <span class="tabIcon">🏟️</span> Sports Broadcast
-      </button>
-      <button class="tabBtn" role="tab" aria-selected="false" data-tab="features">
-        <span class="tabIcon">⭐</span> Directed &amp; Produced
-      </button>
-      <button class="tabBtn" role="tab" aria-selected="false" data-tab="info">
-        <span class="tabIcon">🧠</span> Informational
-      </button>
-      <button class="tabBtn" role="tab" aria-selected="false" data-tab="its">
-        <span class="tabIcon">💻</span> FSU ITS
-      </button>
-    </div>
+    <nav class="workIndex" aria-label="Jump to work"><a href="#sports">Live Games</a><a href="#shows">Sports Shows</a><a href="#dc">Daily Caller</a><a href="#features">Film & Production</a><a href="#info">Impact Theatre</a><a href="#its">FSU ITS</a></nav>
+<section class="workBlock" id="sports">
+<h2 class="workHeading">Sports Broadcast<small>12 PROJECTS</small></h2>
+<div class="videoGrid">
 
-    <!-- ===== TAB: DAILY CALLER (default) ===== -->
-    <div class="tabPanel active" id="tab-dc" role="tabpanel">
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" title="FSU Football vs. NC State — ESPN highlights" src="https://www.youtube.com/embed/6tv550FVLK4" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>FSU Football vs. NC State</strong></h3>
+              <p>Nov 21, 2026 · Seminole Productions</p>
+              <p>I operated Camera 6 from the low left end zone at Doak Campbell Stadium for ACC Network.</p>
+              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=6tv550FVLK4" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">ESPN highlights ↗</a></p>
+            </div>
+          </div>
 
-      <header class="dcMast">
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" title="FSU Women’s Basketball vs. West Florida — Game highlights" src="https://www.youtube.com/embed/3-pXtVnVhoA" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>FSU Women’s Basketball vs. West Florida</strong></h3>
+              <p>Nov 11, 2026 · Seminole Productions</p>
+              <p>I operated Camera 4, the right-side handheld, for ACC Network Extra and in-arena coverage.</p>
+              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=3-pXtVnVhoA" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">Game highlights ↗</a></p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" title="FSU Men’s Basketball vs. Troy — ACC game replay" src="https://www.youtube.com/embed/cu8Zshq2WfI" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>FSU Men’s Basketball vs. Troy</strong></h3>
+              <p>Nov 6, 2026 · Seminole Productions</p>
+              <p>I operated Camera 10 for the reverse angle on the in-arena video boards.</p>
+              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=cu8Zshq2WfI" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">ACC game replay ↗</a></p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" title="FSU Football vs. Virginia — ACC highlights" src="https://www.youtube.com/embed/rJw7xQFuseQ" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>FSU Football vs. Virginia</strong></h3>
+              <p>Oct 3, 2026 · Seminole Productions</p>
+              <p>I worked the Video 2 position in the video room for the in-stadium production at Doak Campbell Stadium.</p>
+              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=rJw7xQFuseQ" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">ACC highlights ↗</a></p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoMeta">
+              <h3><strong>FSU Women’s Soccer vs. UCF</strong></h3>
+              <p>Nov 20, 2026 · Seminole Productions</p>
+              <p>I operated Camera 4 from the high end zone for the first round of the NCAA Tournament on ESPN+.</p>
+              <p style="margin-top:12px;"><a href="https://seminoles.com/news/2026/11/20/womens-soccer-four-goal-second-half-powers-florida-state-in-ncaa-opener" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">FSU match recap ↗</a></p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoMeta">
+              <h3><strong>FSU Women’s Basketball vs. Tampa</strong></h3>
+              <p>Oct 18, 2026 · Seminole Productions</p>
+              <p>I operated Camera 1, the main high game camera, for the in-arena production at the Tucker Center.</p>
+              <p style="margin-top:12px;"><a href="https://seminoles.com/sports/womens-basketball/stats/2026-27/tampa/boxscore/16928" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">FSU box score ↗</a></p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoMeta">
+              <h3><strong>FSU Women’s Volleyball vs. Georgia Tech</strong></h3>
+              <p>Nov 3, 2026 · Seminole Productions</p>
+              <p>I worked as the utility for Camera 5, supporting the left-side handheld operator at Tully Gym.</p>
+              <p style="margin-top:12px;"><a href="https://seminoles.com/sports/womens-volleyball/stats/2026/georgia-tech/boxscore/16778" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">FSU box score ↗</a></p>
+            </div>
+          </div>
+
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/kA-0VAU2Jts" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>JMU vs Florida State Baseball</strong></h3>
+              <p>Wheels Network highlights. I operated Camera 4 (covering bases 1 and 3).</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/EmQeaXJ3KI4" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Mississippi Valley State vs Florida State</strong></h3>
+              <p>ACC Network highlights. I operated Camera 4 (main game cam).</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/b44-j7fHoEE" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>South Carolina State vs Florida State</strong></h3>
+              <p>ACC Network highlights. I operated Camera 1 (main game cam).</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/oDmaZ1W24E8" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Virginia vs Florida State</strong></h3>
+              <p>ACC women’s basketball highlights. I operated Camera 1 (main game cam).</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/uXO3UndWre0" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Stanford vs Florida State</strong></h3>
+              <p>ACC women’s basketball highlights. I operated Camera 1 (main game cam).</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+<section class="workBlock" id="shows">
+<h2 class="workHeading">Seminole Shows &amp; Features<small>10 PROJECTS</small></h2>
+<div class="videoGrid">
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/F6FMaO2VnQk" title="Rick Stockstill – Interim Head Coach Interview" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>FSU Football | Game Day Live – Week 12</strong></h3>
+              <p><strong>Rick Stockstill – Interim Head Coach Interview</strong></p>
+              <p>Video Editor · Seminole Productions | Florida State Athletics</p>
+              <p>Edited the full interview segment featuring FSU Football interim head coach Rick Stockstill for Game Day Live, presented by Bud Light, in collaboration with Meredith. Oversaw the post-production of the interview, focusing on storytelling, pacing, and broadcast presentation. The segment aired ahead of FSU's matchup against NC State on the Seminoles Unconquered streaming platform.</p>
+              <p style="margin-top:12px;"><a href="https://youtu.be/F6FMaO2VnQk" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">▶ Watch on YouTube</a></p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/E3en4zjgsX8" title="Cam Martin Feature" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>FSU Football | Game Day Live – Week 1</strong></h3>
+              <p><strong>Cam Martin Feature</strong></p>
+              <p>Video Editor · Seminole Productions | Florida State Athletics</p>
+              <p>Edited the Cam Martin feature for FSU Football's Game Day Live, presented by Bud Light. Focused on narrative development, visual storytelling, and pacing to create an engaging feature for the Week 1 pregame broadcast, distributed through the Seminoles Unconquered streaming platform.</p>
+              <p style="margin-top:12px;"><a href="https://youtu.be/E3en4zjgsX8" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">▶ Watch on YouTube</a></p>
+            </div>
+          </div>
+
+
+          <div class="videoCard" id="norvell">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/8KyG5idt94U" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Football — Episode 10: Virginia Tech</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Coach Mike Norvell, Football Player Mandrell Desir, and RB Coach David Johnson.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/iypooLatCB8" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Basketball — Episode 1</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Mens Basketball Player Chauncey Wiggins, and Michael Fly.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/mpAfWsKi7ms" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Basketball — Episode 2</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Assistant Coach Jim Moran, and Mens Basketball Player Kobe Magee.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/Gz37SVys-SM" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Basketball — Episode 3</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Assistant Coach Gillion, and Mens Basketball Player Alex Steen.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/p42L34NFkkI" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Basketball — Episode 4</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring General Manager Michael Fly, Assistant Coach and Director of Player Development Chris Kent, Director of Video and Scouting Kyle Washington, and Mens Basketball players Robert McCray V and Thomas Basong.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/IZ5Jo_YEHDU" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Basketball — Episode 5</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Mens Basketball players AJ Swinton, Womens Basketball Head Coach Brooke Wyckoff, and Womens Basketball players Solé Williams and Tatum Greene.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/nOU9Zh6RseU" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Baseball — Episode 1</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Head Coach Link Jarrett and Voice of FSU Baseball Eric Luallen.</p>
+            </div>
+          </div>
+
+          <div class="videoCard">
+            <div class="videoEmbed">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/JYVy8DGm4Fw" allowfullscreen></iframe>
+            </div>
+            <div class="videoMeta">
+              <h3><strong>Inside Seminole Athletics — Episode 1</strong></h3>
+              <p>Camera 1 (main interview cam). Featuring Head Coaches Lonni Alameda, Sara Tisdale, and Brooke Niles, hosted by Jack Kavovit.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+<section class="workBlock" id="dc">
+
+<header class="dcMast">
         <p class="dcMastKicker">The Daily Caller · Washington, D.C. · Summer 2026</p>
         <h2 class="dcMastTitle">The D.C.&nbsp;Issue</h2>
         <p class="dcMastStand">A videography internship in the capital — operating camera on studio interviews and field shoots, editing long-form video, and cutting the shorts, reels, and captioned clips published across the Daily Caller's platforms.</p>
@@ -217,7 +457,7 @@
       </header>
 
       <!-- 1. Eduard Habsburg / Vatican series -->
-      <div class="dcGroup open">
+      <div class="dcGroup" id="habsburg">
         <div class="dcSecHead dcHead" role="button" tabindex="0"><img class="dcAvatar" src="assets/profiles/dailycaller.jpg" alt="" loading="lazy" onerror="this.style.display='none'"><div class="dcTitleWrap"><span class="dcEyebrow">The Interview</span><h2 class="dcGroupTitle">Eduard Habsburg</h2></div><span class="dcCount">6 films</span><div class="dcChevron">▾</div></div>
         <span class="dcTapHint">6 films · Tap to view ↓</span>
         <div class="dcBody"><p class="dcGroupSub">I operated camera on this studio interview with Eduard Habsburg — Hungary's Ambassador to the Holy See, with 154K followers on YouTube — then edited the full 49-minute video and cut a series of shorts from the footage.</p>
@@ -287,7 +527,7 @@
       </div></div>
 
       <!-- 2. Rebeka Zeljko -->
-      <div class="dcGroup open">
+      <div class="dcGroup" id="rebeka">
         <div class="dcSecHead dcHead" role="button" tabindex="0"><img class="dcAvatar" src="assets/profiles/rebeka.jpg" alt="" loading="lazy" onerror="this.style.display='none'"><div class="dcTitleWrap"><span class="dcEyebrow">Correspondent · National</span><h2 class="dcGroupTitle">Rebeka Zeljko</h2></div><span class="dcCount">14 films</span><div class="dcChevron">▾</div></div>
         <span class="dcTapHint">14 films · Tap to view ↓</span>
         <div class="dcBody"><p class="dcGroupSub">Filmed, produced, and edited 14 videos for national correspondent Rebeka Zeljko, plus the shorts and social cuts published alongside each one. Listed in chronological order.</p>
@@ -453,7 +693,7 @@
       </div></div>
 
       <!-- 3. Ashley Brasfield -->
-      <div class="dcGroup open">
+      <div class="dcGroup" id="ashley">
         <div class="dcSecHead dcHead" role="button" tabindex="0"><img class="dcAvatar" src="assets/profiles/ashley.jpg" alt="" loading="lazy" onerror="this.style.display='none'"><div class="dcTitleWrap"><span class="dcEyebrow">Correspondent</span><h2 class="dcGroupTitle">Ashley Brasfield</h2></div><span class="dcCount">11 films</span><div class="dcChevron">▾</div></div>
         <span class="dcTapHint">3 films · Tap to view ↓</span>
         <div class="dcBody"><p class="dcGroupSub">Filmed, produced, and edited all videos, shorts, and X cuts for correspondent Ashley Brasfield.</p>
@@ -586,7 +826,7 @@
       </div></div>
 
       <!-- 4. Reagan Reese -->
-      <div class="dcGroup open">
+      <div class="dcGroup" id="reese">
         <div class="dcSecHead dcHead" role="button" tabindex="0"><img class="dcAvatar" src="assets/profiles/reagan.jpg" alt="" loading="lazy" onerror="this.style.display='none'"><div class="dcTitleWrap"><span class="dcEyebrow">The White House</span><h2 class="dcGroupTitle">Reagan Reese</h2></div><span class="dcCount">6 films</span><div class="dcChevron">▾</div></div>
         <span class="dcTapHint">6 films · Tap to view ↓</span>
         <div class="dcBody"><p class="dcGroupSub">Edited, clipped, and captioned social reels for White House correspondent Reagan Reese, published on Instagram and X.</p>
@@ -654,7 +894,7 @@
       </div></div>
 
       <!-- 5. El Salvador / CECOT documentary clips -->
-      <div class="dcGroup open">
+      <div class="dcGroup" id="cecot">
         <div class="dcSecHead dcHead" role="button" tabindex="0"><img class="dcAvatar" src="assets/profiles/dailycaller.jpg" alt="" loading="lazy" onerror="this.style.display='none'"><div class="dcTitleWrap"><span class="dcEyebrow">The Documentary</span><h2 class="dcGroupTitle">Inside CECOT</h2></div><span class="dcCount">6 films</span><div class="dcChevron">▾</div></div>
         <span class="dcTapHint">6 films · Tap to view ↓</span>
         <div class="dcBody"><p class="dcGroupSub">Clipped a Daily Caller documentary into horizontal and vertical social cuts with captions, published as YouTube videos, Shorts, Instagram reels, and X posts.</p>
@@ -739,7 +979,7 @@
       </div></div>
 
       <!-- 6a. Puppet Edgar series -->
-      <div class="dcGroup open">
+      <div class="dcGroup" id="edgar">
         <div class="dcSecHead dcHead" role="button" tabindex="0"><img class="dcAvatar" src="assets/profiles/puppet.jpg" alt="" loading="lazy" onerror="this.style.display='none'"><div class="dcTitleWrap"><span class="dcEyebrow">On the Street</span><h2 class="dcGroupTitle">Puppet Edgar</h2></div><span class="dcCount">15 films</span><div class="dcChevron">▾</div></div>
         <span class="dcTapHint">15 films · Tap to view ↓</span>
         <div class="dcBody"><p class="dcGroupSub">Field videos featuring Puppet Edgar. I filmed the man-on-the-street video on location, and edited and clipped multiple cuts from protest footage, published as YouTube Shorts and Instagram Reels.</p>
@@ -889,273 +1129,15 @@
       </div></div>
 
       
-      </div>
-
-    <!-- ===== TAB: SPORTS ===== -->
-    <div class="tabPanel" id="tab-sports" role="tabpanel">
-
-      <!-- Subtabs -->
-      <div class="subtabs" role="tablist" aria-label="Sports subcategories">
-        <button class="subtabBtn active" type="button" data-subtab="acc">📺 Game Coverage</button>
-        <button class="subtabBtn" type="button" data-subtab="shows">🎤 Seminole Shows</button>
-      </div>
-
-      <!-- Subpanel: ACC -->
-      <div class="subPanel active" id="sub-acc">
-        <div class="videoGrid">
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe loading="lazy" title="FSU Football vs. NC State — ESPN highlights" src="https://www.youtube.com/embed/6tv550FVLK4" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>FSU Football vs. NC State</strong></h3>
-              <p>Nov 21, 2026 · Seminole Productions</p>
-              <p>I operated Camera 6 from the low left end zone at Doak Campbell Stadium for ACC Network.</p>
-              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=6tv550FVLK4" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">ESPN highlights ↗</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe loading="lazy" title="FSU Women’s Basketball vs. West Florida — Game highlights" src="https://www.youtube.com/embed/3-pXtVnVhoA" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>FSU Women’s Basketball vs. West Florida</strong></h3>
-              <p>Nov 11, 2026 · Seminole Productions</p>
-              <p>I operated Camera 4, the right-side handheld, for ACC Network Extra and in-arena coverage.</p>
-              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=3-pXtVnVhoA" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">Game highlights ↗</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe loading="lazy" title="FSU Men’s Basketball vs. Troy — ACC game replay" src="https://www.youtube.com/embed/cu8Zshq2WfI" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>FSU Men’s Basketball vs. Troy</strong></h3>
-              <p>Nov 6, 2026 · Seminole Productions</p>
-              <p>I operated Camera 10 for the reverse angle on the in-arena video boards.</p>
-              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=cu8Zshq2WfI" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">ACC game replay ↗</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe loading="lazy" title="FSU Football vs. Virginia — ACC highlights" src="https://www.youtube.com/embed/rJw7xQFuseQ" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>FSU Football vs. Virginia</strong></h3>
-              <p>Oct 3, 2026 · Seminole Productions</p>
-              <p>I worked the Video 2 position in the video room for the in-stadium production at Doak Campbell Stadium.</p>
-              <p style="margin-top:12px;"><a href="https://www.youtube.com/watch?v=rJw7xQFuseQ" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">ACC highlights ↗</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoMeta">
-              <h3><strong>FSU Women’s Soccer vs. UCF</strong></h3>
-              <p>Nov 20, 2026 · Seminole Productions</p>
-              <p>I operated Camera 4 from the high end zone for the first round of the NCAA Tournament on ESPN+.</p>
-              <p style="margin-top:12px;"><a href="https://seminoles.com/news/2026/11/20/womens-soccer-four-goal-second-half-powers-florida-state-in-ncaa-opener" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">FSU match recap ↗</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoMeta">
-              <h3><strong>FSU Women’s Basketball vs. Tampa</strong></h3>
-              <p>Oct 18, 2026 · Seminole Productions</p>
-              <p>I operated Camera 1, the main high game camera, for the in-arena production at the Tucker Center.</p>
-              <p style="margin-top:12px;"><a href="https://seminoles.com/sports/womens-basketball/stats/2026-27/tampa/boxscore/16928" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">FSU box score ↗</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoMeta">
-              <h3><strong>FSU Women’s Volleyball vs. Georgia Tech</strong></h3>
-              <p>Nov 3, 2026 · Seminole Productions</p>
-              <p>I worked as the utility for Camera 5, supporting the left-side handheld operator at Tully Gym.</p>
-              <p style="margin-top:12px;"><a href="https://seminoles.com/sports/womens-volleyball/stats/2026/georgia-tech/boxscore/16778" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">FSU box score ↗</a></p>
-            </div>
-          </div>
-
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/kA-0VAU2Jts" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>JMU vs Florida State Baseball</strong></h3>
-              <p>Wheels Network highlights. I operated Camera 4 (covering bases 1 and 3).</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/EmQeaXJ3KI4" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Mississippi Valley State vs Florida State</strong></h3>
-              <p>ACC Network highlights. I operated Camera 4 (main game cam).</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/b44-j7fHoEE" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>South Carolina State vs Florida State</strong></h3>
-              <p>ACC Network highlights. I operated Camera 1 (main game cam).</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/oDmaZ1W24E8" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Virginia vs Florida State</strong></h3>
-              <p>ACC women’s basketball highlights. I operated Camera 1 (main game cam).</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/uXO3UndWre0" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Stanford vs Florida State</strong></h3>
-              <p>ACC women’s basketball highlights. I operated Camera 1 (main game cam).</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Subpanel: Shows -->
-      <div class="subPanel" id="sub-shows">
-        <div class="videoGrid">
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/F6FMaO2VnQk" title="Rick Stockstill – Interim Head Coach Interview" loading="lazy" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>FSU Football | Game Day Live – Week 12</strong></h3>
-              <p><strong>Rick Stockstill – Interim Head Coach Interview</strong></p>
-              <p>Video Editor · Seminole Productions | Florida State Athletics</p>
-              <p>Edited the full interview segment featuring FSU Football interim head coach Rick Stockstill for Game Day Live, presented by Bud Light, in collaboration with Meredith. Oversaw the post-production of the interview, focusing on storytelling, pacing, and broadcast presentation. The segment aired ahead of FSU's matchup against NC State on the Seminoles Unconquered streaming platform.</p>
-              <p style="margin-top:12px;"><a href="https://youtu.be/F6FMaO2VnQk" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">▶ Watch on YouTube</a></p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/E3en4zjgsX8" title="Cam Martin Feature" loading="lazy" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>FSU Football | Game Day Live – Week 1</strong></h3>
-              <p><strong>Cam Martin Feature</strong></p>
-              <p>Video Editor · Seminole Productions | Florida State Athletics</p>
-              <p>Edited the Cam Martin feature for FSU Football's Game Day Live, presented by Bud Light. Focused on narrative development, visual storytelling, and pacing to create an engaging feature for the Week 1 pregame broadcast, distributed through the Seminoles Unconquered streaming platform.</p>
-              <p style="margin-top:12px;"><a href="https://youtu.be/E3en4zjgsX8" target="_blank" rel="noopener" style="color:var(--accent,#d7c7a5); text-decoration:underline;">▶ Watch on YouTube</a></p>
-            </div>
-          </div>
-
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/8KyG5idt94U" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Football — Episode 10: Virginia Tech</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Coach Mike Norvell, Football Player Mandrell Desir, and RB Coach David Johnson.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/iypooLatCB8" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Basketball — Episode 1</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Mens Basketball Player Chauncey Wiggins, and Michael Fly.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/mpAfWsKi7ms" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Basketball — Episode 2</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Assistant Coach Jim Moran, and Mens Basketball Player Kobe Magee.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/Gz37SVys-SM" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Basketball — Episode 3</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Assistant Coach Gillion, and Mens Basketball Player Alex Steen.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/p42L34NFkkI" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Basketball — Episode 4</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring General Manager Michael Fly, Assistant Coach and Director of Player Development Chris Kent, Director of Video and Scouting Kyle Washington, and Mens Basketball players Robert McCray V and Thomas Basong.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/IZ5Jo_YEHDU" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Basketball — Episode 5</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Head Coach Luke Loucks, Mens Basketball players AJ Swinton, Womens Basketball Head Coach Brooke Wyckoff, and Womens Basketball players Solé Williams and Tatum Greene.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/nOU9Zh6RseU" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Baseball — Episode 1</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Head Coach Link Jarrett and Voice of FSU Baseball Eric Luallen.</p>
-            </div>
-          </div>
-
-          <div class="videoCard">
-            <div class="videoEmbed">
-              <iframe src="https://www.youtube.com/embed/JYVy8DGm4Fw" allowfullscreen></iframe>
-            </div>
-            <div class="videoMeta">
-              <h3><strong>Inside Seminole Athletics — Episode 1</strong></h3>
-              <p>Camera 1 (main interview cam). Featuring Head Coaches Lonni Alameda, Sara Tisdale, and Brooke Niles, hosted by Jack Kavovit.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== TAB: DIRECTED & PRODUCED ===== -->
-    <div class="tabPanel" id="tab-features" role="tabpanel">
-      <p class="dcIntro">Projects I directed, produced, and edited at Florida State University.</p>
+      </section>
+<section class="workBlock" id="features">
+<h2 class="workHeading">Directed &amp; Produced<small>3 PROJECTS</small></h2>
+<p class="dcIntro">Projects I directed, produced, and edited at Florida State University.</p>
       <div class="videoGrid">
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/HZwK5_i530s" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/HZwK5_i530s" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>Documentary — Dog Euthanization</strong></h3>
@@ -1165,7 +1147,7 @@
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/xHxVRwR40rI" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/xHxVRwR40rI" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>Clutch Magazine — FSU Student-Led Fashion Feature</strong></h3>
@@ -1175,7 +1157,7 @@
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/OTm5nPMg01I" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/OTm5nPMg01I" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>Advance Feature: All-Night Yahtzee — FSU A Cappella</strong></h3>
@@ -1184,15 +1166,14 @@
         </div>
 
       </div>
-    </div>
-
-    <!-- ===== TAB: INFORMATIONAL ===== -->
-    <div class="tabPanel" id="tab-info" role="tabpanel">
-      <div class="videoGrid">
+    </section>
+<section class="workBlock" id="info">
+<h2 class="workHeading">Holocaust Impact Theatre<small>4 PROJECTS</small></h2>
+<div class="videoGrid">
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/61fEg5Bn5hA" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/61fEg5Bn5hA" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>Voices of Resistance: Holocaust Impact Theatre</strong></h3>
@@ -1202,7 +1183,7 @@
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/jlcqW2JM0hQ" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/jlcqW2JM0hQ" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>Black Lives Matter: Holocaust Impact Theatre</strong></h3>
@@ -1212,7 +1193,7 @@
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/n-Y-jokDh1A" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/n-Y-jokDh1A" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>The Lasting Impacts of the Holocaust: Holocaust Impact Theatre</strong></h3>
@@ -1222,7 +1203,7 @@
 
         <div class="videoCard">
           <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/fTvlLFQUcTE" allowfullscreen></iframe>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/fTvlLFQUcTE" allowfullscreen></iframe>
           </div>
           <div class="videoMeta">
             <h3><strong>Understanding Immigration in the United States: Holocaust Impact Theatre</strong></h3>
@@ -1230,22 +1211,12 @@
           </div>
         </div>
 
-        <div class="videoCard">
-          <div class="videoEmbed">
-            <iframe src="https://www.youtube.com/embed/FxEjYUB6xnQ" allowfullscreen></iframe>
-          </div>
-          <div class="videoMeta">
-            <h3><strong>This Is Totally Bananas (Real or Cake)</strong></h3>
-            <p>YouTube reel edited for social media creators Simmi Singh and Greg Lindsay.</p>
-          </div>
-        </div>
-
+        
       </div>
-    </div>
-
-    <!-- ===== TAB: FSU ITS ===== -->
-    <div class="tabPanel" id="tab-its" role="tabpanel">
-      <div class="videoGrid">
+    </section>
+<section class="workBlock" id="its">
+<h2 class="workHeading">FSU Information Technology Services<small>5 PROJECTS</small></h2>
+<div class="videoGrid">
 
         <div class="videoCard">
           <div class="videoMeta">
@@ -1292,9 +1263,7 @@
         </div>
 
       </div>
-    </div>
-
-    <!-- Footer -->
+    </section><!-- Footer -->
     <div class="footer">
       <div>© <span id="y"></span> Ella Stephenson De Castro</div>
       <div><a href="index.html">Home</a> · <a href="photography.html">Photography</a> · <a href="about.html">About</a></div>
@@ -1306,63 +1275,36 @@
     // Footer year
     document.getElementById("y").textContent = new Date().getFullYear();
 
-    // Main tabs
-    const tabBtns = document.querySelectorAll(".tabBtn");
-    const tabPanels = document.querySelectorAll(".tabPanel");
-
-    function activateTab(tabName){
-      tabPanels.forEach(p => p.classList.remove("active"));
-      tabBtns.forEach(b => {
-        b.classList.remove("active");
-        b.setAttribute("aria-selected","false");
-      });
-
-      const panel = document.getElementById("tab-" + tabName);
-      if(panel) panel.classList.add("active");
-
-      const activeBtn = document.querySelector(`.tabBtn[data-tab="${tabName}"]`);
-      if(activeBtn){
-        activeBtn.classList.add("active");
-        activeBtn.setAttribute("aria-selected","true");
+    const menu=document.querySelector('.workIndex');
+    const sections=[...document.querySelectorAll('.workBlock')];
+    function highlight(){
+      const offset=menu.offsetHeight+12;
+      document.documentElement.style.setProperty('--offset',offset+'px');
+      const current=sections.filter(s=>s.getBoundingClientRect().top<=offset+12).pop()||sections[0];
+      for(const link of menu.querySelectorAll('a')){
+        if(link.hash==='#'+current.id) link.setAttribute('aria-current','location');
+        else link.removeAttribute('aria-current');
       }
     }
-
-    tabBtns.forEach(btn => {
-      btn.addEventListener("click", () => activateTab(btn.dataset.tab));
+    document.querySelectorAll('.dcGroup').forEach(g=>{
+      const head=g.querySelector('.dcHead');
+      head.setAttribute('aria-expanded','false');
+      head.addEventListener('click',()=>head.setAttribute('aria-expanded',String(g.classList.toggle('open'))));
+      head.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();head.click()}});
     });
-
-    // Subtabs (scoped per tabPanel)
-    document.querySelectorAll(".tabPanel").forEach(panel => {
-      const subBtns = panel.querySelectorAll(".subtabBtn");
-      const subPanels = panel.querySelectorAll(".subPanel");
-
-      function activateSub(subName){
-        subPanels.forEach(p => p.classList.remove("active"));
-        subBtns.forEach(b => b.classList.remove("active"));
-
-        const target = panel.querySelector("#sub-" + subName);
-        if(target) target.classList.add("active");
-
-        const active = panel.querySelector(`.subtabBtn[data-subtab="${subName}"]`);
-        if(active) active.classList.add("active");
+    function reveal(){
+      const target=document.getElementById(location.hash.slice(1));
+      if(target?.matches('.dcGroup')){
+        target.classList.add('open');
+        target.querySelector('.dcHead').setAttribute('aria-expanded','true');
+        target.scrollIntoView();
       }
-
-      subBtns.forEach(b => b.addEventListener("click", () => activateSub(b.dataset.subtab)));
-    });
-
-    // Collapsible Daily Caller sections ("folders")
-    const dcGroups = document.querySelectorAll(".dcGroup");
-    dcGroups.forEach((g, i) => {
-      // All sections closed on load; tap to open.
-      g.classList.remove("open");
-      const head = g.querySelector(".dcHead");
-      if(!head) return;
-      const toggle = () => g.classList.toggle("open");
-      head.addEventListener("click", toggle);
-      head.addEventListener("keydown", e => {
-        if(e.key === "Enter" || e.key === " "){ e.preventDefault(); toggle(); }
-      });
-    });
+      highlight();
+    }
+    addEventListener('hashchange',reveal);
+    addEventListener('resize',highlight);
+    addEventListener('scroll',highlight,{passive:true});
+    reveal();
   </script>
 
 </body>
