@@ -91,6 +91,19 @@ main{height:320vh;background:#09090c}
 main canvas{width:100%;height:100vh;height:100dvh;position:sticky;top:0;display:block}
 @media(max-width:650px){.mast .nav{flex-direction:column;gap:12px;padding:14px 0}.mast .navlinks{display:flex;gap:12px;font-size:10px;letter-spacing:.05em}}
 @media(prefers-reduced-motion:reduce){main{height:100vh}}
+
+.shot{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.shot canvas{position:static;height:100%;transition:filter .48s}
+.shot::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 65% 48%,white,transparent 80%);opacity:0}
+.shot.expose::after{animation:expose .38s ease-out}
+@keyframes expose{0%{opacity:0}12%{opacity:.62}100%{opacity:0}}
+.enterWork{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:24px;white-space:nowrap;background:#fffaf3;color:#160d11;padding:20px 32px;border-radius:50px;text-transform:uppercase;font:700 clamp(14px,1.5vw,20px) Arial,sans-serif;letter-spacing:.1em;visibility:hidden;opacity:0;transform:translate(-50%,-25%) scale(.93);transition:opacity .35s,transform .45s cubic-bezier(.19,1,.22,1),background .2s}
+.enterWork span{color:#ae132c;font-size:1.4em}
+.enterWork:hover,.enterWork:focus-visible{background:#ffd9de;outline:3px solid white;outline-offset:5px}
+.finish canvas{filter:brightness(.46)}
+.finish .enterWork{visibility:visible;opacity:1;transform:translate(-50%,-50%)}
+.ready .section{display:none}
+@media(prefers-reduced-motion:reduce){.shot.expose::after{animation:none}}
 </style>
 </head>
 <body>
@@ -105,7 +118,7 @@ main canvas{width:100%;height:100vh;height:100dvh;position:sticky;top:0;display:
         <a href="EllaStephensonDeCastro_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
       </div>
     </nav></div></header>
-<main hidden><canvas role="img" aria-label="Ella Stephenson De Castro, camera operator, editor and director. Scroll for photos from sports broadcasts, interviews and film sets."></canvas></main>
+<main hidden><div class="shot"><canvas role="img" aria-label="Ella Stephenson De Castro, camera operator, editor and director. Scroll for photos from sports broadcasts, interviews and film sets."></canvas><a class="enterWork" href="video.html#sports">View Work <span aria-hidden="true">↗</span></a></div></main>
 <div class="wrap">
 
     <section class="hero">
@@ -257,13 +270,17 @@ const c=document.querySelector('canvas'),stage=document.querySelector('main')
 const make=(width,height)=>Object.assign(document.createElement('canvas'),{width,height})
 Promise.all((window.cameraPhotos).map(src=>{let im=new Image;im.src=src;return im.decode().then(()=>im)})).then(images=>{
 const draw=setup(c,make,images); stage.hidden=false;document.querySelector(".hero").hidden=true;document.body.classList.add("ready")
+const shot=stage.querySelector('.shot')
+let fired=scrollY>4
+addEventListener('scroll',()=>{if(!fired && scrollY>3){fired=true;shot.classList.add('expose')}},{passive:true})
 let p=0,id=0
 function tick(){
 id=0
-let target=Math.max(0,Math.min(1,(-stage.getBoundingClientRect().top)/(stage.offsetHeight-c.clientHeight)))
+let target=Math.max(0,Math.min(1,(-stage.getBoundingClientRect().top)/((stage.offsetHeight-c.clientHeight)*.7)))
 p+=(target-p)*.17
 if(Math.abs(target-p)<.0003)p=target
 draw(p)
+shot.classList.toggle("finish",p>=.995)
 if(p!==target)queue()
 }
 function queue(){if(!id)id=requestAnimationFrame(tick)}
