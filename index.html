@@ -83,11 +83,19 @@
     .cActions{ width:100%; }
     .btnLight{ flex:1; justify-content:center; }
   }
+
+.ready .hero {display:none}
+.ready .mast{background:#09090c;color:white}
+.ready .navlinks{color:#eee}
+main{height:320vh;background:#09090c}
+main canvas{width:100%;height:100vh;height:100dvh;position:sticky;top:0;display:block}
+@media(max-width:650px){.mast .nav{flex-direction:column;gap:12px;padding:14px 0}.mast .navlinks{display:flex;gap:12px;font-size:10px;letter-spacing:.05em}}
+@media(prefers-reduced-motion:reduce){main{height:100vh}}
 </style>
 </head>
 <body>
 
-  <div class="wrap">
+  <header class="mast"><div class="wrap">
     <nav class="nav">
       <div class="brand">Ella De Castro</div>
       <div class="navlinks">
@@ -96,7 +104,9 @@
         <a href="about.html">About</a>
         <a href="EllaStephensonDeCastro_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
       </div>
-    </nav>
+    </nav></div></header>
+<main hidden><canvas role="img" aria-label="Ella Stephenson De Castro, camera operator, editor and director. Scroll for photos from sports broadcasts, interviews and film sets."></canvas></main>
+<div class="wrap">
 
     <section class="hero">
       <div>
@@ -163,5 +173,106 @@
   </section>
 
   <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
-</body>
+<script src="assets/camera-photos.js"></script>
+<script>if(window.cameraPhotos && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+function setup(c,make,images){
+const body=make(1800,1200)
+let g=body.getContext('2d')
+function rect(x,y,w,h,col,r=0){g.fillStyle=col;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function disc(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function grad(x,y,X,Y,...cs){let a=g.createLinearGradient(x,y,X,Y);cs.forEach((v,i)=>a.addColorStop(i/(cs.length-1),v));return a}
+function label(s,x,y,size,col='#f4f2ec',align='left',font='Arial, sans-serif'){g.fillStyle=col;g.font='bold '+size+'px '+font;g.textAlign=align;g.fillText(s,x,y)}
+function key(x,y,s,r=20){disc(x,y+2,r+4,'#08090c');disc(x,y,r+1,grad(x,y-r,x,y+r,'#acb1bc','#151619','#080808'));disc(x,y,r-1,grad(x,y-r,x,y+r,'#43444a','#15171a'));label(s,x,y+4,11,'#eee','center')}
+g.scale(2,2);g.translate(450,300)
+const metal=grad(-415,0,415,0,'#831226','#363740','#565961','#24252b','#41444d','#111216','#38373c')
+for(const x of [-321,309]){
+rect(x-59,-253,118,62,metal,10)
+for(let j=0;j<37;j++)rect(x-55+j*3,-249,1.6,44,'#090b0f')
+rect(x-54,-255,108,3,'#a4a5ac',1)}
+rect(-154,-270,223,79,metal,11);rect(-143,-265,200,58,'#131418',6)
+for(let j=0;j<22;j++)rect(-136+j*8.8,-260,4,42,'#292a2d')
+rect(-418,-220,836,470,grad(-400,-220,280,250,'#ff4053','#777884','#22242c','#08090c'),40)
+rect(-415,-215,830,460,grad(-400,-215,-390,250,'#555861','#2e3036','#17181d','#202126','#0d0e11'),38)
+rect(314,-196,94,430,grad(314,0,408,0,'#191b1f','#33363c','#08090b'),32)
+let seed=117
+for(let i=0;i<55000;i++){seed=seed*16807%2147483647;let x=seed%794-397;seed=seed*16807%2147483647;rect(x,seed%421-195,1.1,1.2,seed%2?'#ffffff12':'#00000039')}
+rect(-398,-127,588,360,'#060709',15)
+rect(-394,-123,580,351,grad(-390,-130,170,230,'#8c8f99','#303037','#111116'),13)
+rect(-391,-120,574,345,'#0a0b0e',11)
+rect(-365,-101,526,296,'#030303',3)
+label('E D C',-102,217,14,'#b9bec8','center')
+label('CINEMA   /   4K',-365,-161,17)
+key(-168,-169,'MENU',21);key(-94,-169,'ISO');key(-21,-169,'WB');key(53,-169,'DISP')
+rect(113,-192,107,41,'#050607',10)
+for(let i=0;i<27;i++)rect(119+i*3.6,-186,2,28,grad(0,-186,0,-158,'#50525d','#282932','#0e1016'))
+key(270,-162,'',29);disc(270,-162,22,'#a90d24');disc(270,-162,18,grad(0,-182,0,-142,'#ff5962','#ad0e20'));label('REC',270,-119,12,'white','center')
+key(344,-87,'AF-ON',25);key(240,-69,'Fn')
+disc(288,41,85,'#08090b')
+disc(288,41,79,grad(230,-26,320,120,'#80818b','#24242a','#090a0c'))
+for(let i=0;i<108;i++){g.save();g.translate(288,41);g.rotate(i*Math.PI/54);rect(-1,-79,2,10,'#111216');g.restore()}
+disc(288,41,68,'#0b0c10');disc(288,41,65,grad(0,-25,0,109,'#43454c','#18191f'));key(288,41,'SET',30)
+for(let i=0;i<4;i++){g.save();g.translate(288,41);g.rotate(i*Math.PI/2);label('▲',0,-48,12,'#bbb','center');g.restore()}
+key(242,175,'▶');key(333,175,'C3')
+for(let [x,y] of [[-393,-181],[387,-178],[388,212],[-404,203]]){disc(x,y,6,'black');rect(x-4,y-1,8,2,'#686868')}
+g=c.getContext('2d')
+const ease=v=>{v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)}
+function cover(im,x,y,w,h,fx=.5,fy=.5){
+let k=Math.max(w/im.width,h/im.height),a=w/k,b=h/k
+g.drawImage(im,(im.width-a)*fx,(im.height-b)*fy,a,b,x,y,w,h)}
+return function draw(p){
+let W=c.width,H=c.height,m=W/H<.92,a=ease(p/.47),b=ease((p-.41)/.59),u=Math.min(W/1280,H/720)
+let bg=g.createRadialGradient(W*.76,H*.49,0,W*.76,H*.49,W*.67)
+;['#9a182e','#440d19','#15090e','#08080a'].forEach((v,i)=>bg.addColorStop(i/3,v));rect(0,0,W,H,bg)
+g.save();g.globalAlpha=1-ease(p/.32)
+let l=W*.057,t=m?H*.14:H*.35,f=m?W*.112:u*79
+label('CAMERA OPERATOR    /    EDITOR    /    DIRECTOR',l,t-f*.45,f*.158,'#ff8795','left','monospace')
+label('ELLA',l,t+f*.56,f*1.28);label('STEPHENSON',l,t+f*1.41,f*.765);label('DE CASTRO',l,t+f*2.38,f*.94)
+label('↓   SCROLL TO EXPLORE',l,H*.935,f*.16,'#dfd0d0','left','monospace')
+g.restore()
+let scale=(m?W/940:u*.724)*(1-a)+a*Math.min(W/970,H/688)
+let rot=(1-a)*-.121
+let cx=(m?W*.5:W*.728)*(1-a)+a*W*.5,cy=(m?H*.682:H*.5)*(1-a)+a*H*.5
+let sx=cx+scale*(-102*Math.cos(rot)-47*Math.sin(rot)),sy=cy+scale*(-102*Math.sin(rot)+47*Math.cos(rot))
+let z=ease((p-.37)/.63)
+sx+=(W/2-sx)*z;sy+=(H/2-sy)*z
+scale+=z*(Math.max(W/524,H/294)-scale)
+g.save();g.translate(sx,sy);g.rotate(rot);g.scale(scale,scale)
+g.drawImage(body,-348,-347,900,600)
+let w=524+(W/scale-524)*z,h=294+(H/scale-294)*z
+g.beginPath();g.rect(-w/2,-h/2,w,h);g.clip();rect(-w/2,-h/2,w,h,'#08080a')
+let cols=m?4:8,rows=32/cols,tw=w/cols,th=h/rows
+let cw=tw+(w-tw)*(1-b),ch=th+(h-th)*(1-b),gap=3*b/scale
+for(let i=0;i<32;i++){
+let col=i%cols,row=Math.floor(i/cols),idx=(i-(Math.floor(rows/2)*cols+Math.floor(cols/2))+32)%32
+let x=-w/2+col*cw-(1-b)*Math.floor(cols/2)*w,y=-h/2+row*ch-(1-b)*Math.floor(rows/2)*h
+if(x+cw<=-w/2||x>=w/2||y+ch<=-h/2||y>=h/2)continue
+cover(images[idx],x+gap,y+gap,cw-2*gap,ch-2*gap,idx===7?.96:idx===22?.3:.5,idx===0?.07:.48)}
+g.globalAlpha=1-ease(p/.36)
+rect(-248,-134,70,23,'#be1029');label('● REC',-239,-117,15);label('4K   24p',242,-116,14,'white','right','monospace')
+label('1/50     F2.8     ISO 800',-239,131,13,'white','left','monospace')
+g.restore()
+}}
+
+const c=document.querySelector('canvas'),stage=document.querySelector('main')
+const make=(width,height)=>Object.assign(document.createElement('canvas'),{width,height})
+Promise.all((window.cameraPhotos).map(src=>{let im=new Image;im.src=src;return im.decode().then(()=>im)})).then(images=>{
+const draw=setup(c,make,images); stage.hidden=false;document.querySelector(".hero").hidden=true;document.body.classList.add("ready")
+let p=0,id=0
+function tick(){
+id=0
+let target=Math.max(0,Math.min(1,(-stage.getBoundingClientRect().top)/(stage.offsetHeight-c.clientHeight)))
+p+=(target-p)*.17
+if(Math.abs(target-p)<.0003)p=target
+draw(p)
+if(p!==target)queue()
+}
+function queue(){if(!id)id=requestAnimationFrame(tick)}
+function size(){
+const k=Math.min(devicePixelRatio||1,1800/Math.max(c.clientWidth,c.clientHeight))
+c.width=Math.round(c.clientWidth*k);c.height=Math.round(c.clientHeight*k)
+queue()
+}
+addEventListener('resize',size);addEventListener('scroll',queue,{passive:true});size()
+}).catch(()=>{stage.hidden=true;document.body.classList.remove('ready');document.querySelector('.hero').hidden=false})
+}</script></body>
 </html>
